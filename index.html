@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Космический гид | Вселенная рядом</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-flex">
+            <h1><i class="fas fa-meteor"></i> Космический гид</h1>
+            <nav>
+                <ul>
+                    <li><a href="#main-page" class="nav-link">Главная</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                    <li><a href="#facts" class="nav-link">Интересные факты</a></li>
+                    <li><a href="#contacts" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="main-page">
+            <h2 class="section-title"><i class="fas fa-rocket"></i> О космосе</h2>
+            <div class="intro-text">
+                <p>Космос — это бескрайнее пространство, наполненное галактиками, звёздами, планетами и тайнами. С древних времён человечество смотрит на небо и задаётся вопросом: одни ли мы во Вселенной? Этот сайт посвящён удивительным фактам и красоте далёких миров.</p>
+                <p>Каждый день учёные открывают новые экзопланеты, изучают чёрные дыры и отправляют зонды к границам Солнечной системы. Космос ближе, чем кажется!</p>
+            </div>
+            <div class="fun-list">
+                <h3><i class="fas fa-star"></i> Почему космос — это интересно?</h3>
+                <ul>
+                    <li><i class="fas fa-moon"></i> Мы знаем о Вселенной меньше, чем о глубинах океана.</li>
+                    <li><i class="fas fa-sun"></i> Каждую минуту в космосе происходит что-то невероятное.</li>
+                    <li><i class="fas fa-microchip"></i> Изучение космоса помогает развивать технологии на Земле.</li>
+                    <li><i class="fas fa-user-astronaut"></i> На МКС астронавты видят 16 рассветов за сутки.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="gallery">
+            <h2 class="section-title"><i class="fas fa-images"></i> Фотогалерея</h2>
+            <div class="gallery-stats">
+                <span class="stat-pill"><i class="fas fa-image"></i> Всего фото: <span id="photo-counter">6</span></span>
+                <span class="stat-pill"><i class="fas fa-heart" style="color: #ff6b8b;"></i> Всего ❤️: <span id="total-likes-counter">0</span></span>
+            </div>
+            <div class="gallery-grid" id="galleryGrid">
+            </div>
+        </section>
+
+        <section id="facts">
+            <h2 class="section-title"><i class="fas fa-lightbulb"></i> Интересные факты о космосе</h2>
+            <div class="facts-grid">
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-temperature-high"></i></div>
+                    <h3>Горячий и холодный</h3>
+                    <p>На Солнце температура поверхности достигает 5500°C, а в космосе рядом с ним может быть -270°C в тени.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-weight-hanging"></i></div>
+                    <h3>Невесомость</h3>
+                    <p>На МКС астронавты теряют до 2% костной массы каждый месяц из-за отсутствия гравитации.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-volume-off"></i></div>
+                    <h3>Тишина в космосе</h3>
+                    <p>В космическом вакууме звук не распространяется — там абсолютная тишина.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-water"></i></div>
+                    <h3>Океаны на спутниках</h3>
+                    <p>Под поверхностью спутника Юпитера Европы скрывается океан, в котором может быть жизнь.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Космический год</h3>
+                    <p>Один год на Нептуне длится 165 земных лет — так долго планета оборачивается вокруг Солнца.</p>
+                </div>
+                <div class="fact-card">
+                    <div class="fact-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Алмазный дождь</h3>
+                    <p>На Сатурне и Юпитере из атмосферы выпадают алмазы из-за высокого давления.</p>
+                </div>
+            </div>
+            <div class="facts-quote">
+                <i class="fas fa-quote-left"></i>
+                <p>"Космос не так далёк. Всего час езды, если ваша машина едет вертикально вверх." — Фред Хойл</p>
+            </div>
+        </section>
+         <section id="contacts">
+            <h2 class="section-title"><i class="fas fa-address-card"></i> Связь со мной</h2>
+            <div class="contacts-wrapper">
+                <!-- Информационная карточка -->
+                <div class="info-card">
+                    <h3>Разработчик</h3>
+                    <div class="contact-detail"><i class="fas fa-user-astronaut"></i> <strong>Таашев Арсен</strong></div>
+                    <div class="contact-detail"><i class="fas fa-envelope"></i> <a href="mailto:hello@spacehub.ru">hello@spacehub.ru</a></div>
+                    <div class="contact-detail"><i class="fas fa-globe"></i> Специализация: астрономия, астрофотография</div>
+                    <div class="contact-detail"><i class="fab fa-telegram"></i> <a href="#">@space_explorer</a></div>
+                    <div class="contact-detail"><i class="fab fa-vk"></i> <a href="#">vk.com/spacehub</a></div>
+                    <div class="contact-detail"><i class="fab fa-github"></i> <a href="#">github.com/astronaut</a></div>
+                    <div class="contact-detail"><i class="fas fa-map-marker-alt"></i> Москва, Планетарий</div>
+                </div>
+
+                <!-- Форма обратной связи с псевдоклассами -->
+                <div class="form-card">
+                    <h3>Написать сообщение</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Ваше имя <span class="required-star">*</span></label>
+                            <input type="text" id="name" placeholder="Иван Петров" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-at"></i> Email <span class="required-star">*</span></label>
+                            <input type="email" id="email" placeholder="ivan@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-tag"></i> Тема</label>
+                            <select id="topic">
+                                <option value="вопрос">Вопрос о космосе</option>
+                                <option value="сотрудничество">Сотрудничество</option>
+                                <option value="ошибка">Сообщить об ошибке</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-pen"></i> Сообщение <span class="required-star">*</span></label>
+                            <textarea id="message" rows="4" placeholder="Напишите, что вас интересует..." required></textarea>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="consent" required>
+                            <label for="consent">Я согласен на обработку персональных данных <span class="required-star">*</span></label>
+                        </div>
+                        <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Отправить</button>
+                        <p class="form-status" id="formStatus"></p>
+                    </form>
+                </div>
+            </div>
+            <!-- Дополнительный блок FAQ / график -->
+            <div class="faq-block">
+                <div class="faq-item">
+                    <i class="fas fa-clock"></i> <strong>График ответов:</strong> ежедневно с 10:00 до 19:00 MSK
+                </div>
+                <div class="faq-item">
+                    <i class="fas fa-question-circle"></i> <strong>FAQ:</strong> Можно ли использовать фото? — Да, с указанием источника.
+                </div>
+                <div class="faq-item">
+                    <i class="fas fa-comment-dots"></i> <strong>Быстрая связь:</strong> Напишите в Telegram, отвечу быстрее!
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>© Таашев Арсен, 1 курс 2026</p>
+            
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+    
